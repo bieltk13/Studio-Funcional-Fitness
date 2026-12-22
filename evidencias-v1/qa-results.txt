@@ -1,0 +1,66 @@
+Browser tab: 1288072858, Title: "QA local SFF", URL: "http://127.0.0.1:4173/qa.html".
+1 AXWebArea QA local SFF, URL: 127.0.0.1:4173/qa.html
+	2 text [
+  {
+    "w": 1440,
+    "images": true,
+    "overflow": false,
+    "anchors": true,
+    "menuPass": true,
+    "choice": true,
+    "invalid": true,
+    "submit": true,
+    "faq": true,
+    "height": 4503
+  },
+  {
+    "w": 1024,
+    "images": true,
+    "overflow": false,
+    "anchors": true,
+    "menuPass": true,
+    "choice": true,
+    "invalid": true,
+    "submit": true,
+    "faq": true,
+    "height": 4168
+  },
+  {
+    "w": 768,
+    "images": true,
+    "overflow": false,
+    "anchors": true,
+    "menuPass": true,
+    "choice": true,
+    "invalid": true,
+    "submit": true,
+    "faq": true,
+    "height": 4136
+  },
+  {
+    "w": 390,
+    "images": true,
+    "overflow": false,
+    "anchors": true,
+    "menuPass": true,
+    "choice": true,
+    "invalid": true,
+    "submit": true,
+    "faq": true,
+    "height": 6093
+  },
+  {
+    "w": 360,
+    "images": true,
+    "overflow": false,
+    "anchors": true,
+    "menuPass": true,
+    "choice": true,
+    "invalid": true,
+    "submit": true,
+    "faq": true,
+    "height": 6439
+  }
+]
+
+The focused UI element is 1 AXWebArea QA local SFF, URL: 127.0.0.1:4173/qa.html

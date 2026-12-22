@@ -1,0 +1,8 @@
+STUDIO FUNCIONAL FITNESS — START V3
+1. Extraia todo o ZIP.
+2. Abra index.html no navegador: prévia completa, autocontida e sem instalação.
+3. Para editar o código e trocar imagens, use fonte/index.html e fonte/assets/.
+4. O relatório de QA e as evidências documentam as versões.
+5. O WhatsApp apenas prepara a mensagem; nenhuma reserva é confirmada automaticamente.
+
+Prévia privada. Antes de publicar, confirme os dados comerciais e os direitos das fotos com o Studio.
